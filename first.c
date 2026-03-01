@@ -15,7 +15,6 @@ int main()
 
     if (quantity >= 1000)
     {
-
         price = price * 0.9;
         printf("\n Total Price With Discount: %d ", price);
     }
